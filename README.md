@@ -2,6 +2,12 @@
 
 Aplicação web de cotações monetárias com React, TypeScript e Vite no frontend; Express no backend; contas persistidas em MySQL com login por e-mail/senha ou Google; e cotações externas da API Frankfurter (referência do Banco Central Europeu). A interface e a API estão em português.
 
+## Estrutura do projeto
+
+- `frontend/`: aplicação React, TypeScript e Vite.
+- `backend/`: API Express, autenticação, acesso ao MySQL, migrações e testes.
+- `package.json` na raiz: workspaces e comandos para executar, compilar e testar o projeto.
+
 ## Requisitos
 
 - Node.js 20 ou superior
